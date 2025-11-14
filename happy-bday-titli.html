@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Titli 💖💕</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffdee9, #b5fffc);
+    animation: gradientShift 30s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  @keyframes gradientShift {
+    0% { background: linear-gradient(135deg, #ffdee9, #b5fffc); }
+    25% { background: linear-gradient(135deg, #ffd9f3, #ccefff); }
+    50% { background: linear-gradient(135deg, #ffe0f0, #c0f0f5); }
+    75% { background: linear-gradient(135deg, #ffd6eb, #d0f8ff); }
+    100% { background: linear-gradient(135deg, #ffdee9, #b5fffc); }
+  }
+
+  .section {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+    width: 100%;
+    pointer-events: none;
+  }
+  .section.show { opacity: 1; pointer-events: auto; }
+  .section.fadeOut { opacity: 0; pointer-events: none; }
+
+  #giftBox {
+    width: 150px;
+    height: 150px;
+    background: #ff69b4;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.4s;
+    z-index:2;
+  }
+  #giftBox:hover { transform: scale(1.1); }
+  #giftBox::before { content: "🎁"; font-size: 70px; }
+
+  #message {
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff1493;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .nextButton {
+    padding: 12px 25px;
+    font-size: 1.2em;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #ff69b4;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    display: none; /* hidden until shown */
+  }
+  .nextButton:hover { transform: scale(1.1); background: #ff85c1; }
+
+  .heart {
+    position: absolute;
+    font-size: 24px;
+    opacity: 0;
+    animation: floatUp 6s ease-in infinite;
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-400px) scale(0.5); opacity: 0; }
+  }
+
+  /* Letter box styling (now scrollable) */
+  #letterBox {
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+    padding: 25px 30px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    max-width: 600px;
+    text-align: left;
+    font-size: 1.05em;
+    color: #444;
+    line-height: 1.6em;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1.5s ease;
+    white-space: pre-line;
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+  #letterBox.show { opacity: 1; transform: translateY(0); }
+
+  #photoContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease;
+  }
+
+  #caption {
+    margin-top: 15px;
+    font-size: 1.1em;
+    color: #333;
+    opacity: 0;
+    transition: opacity 1s ease;
+  }
+</style>
+</head>
+<body>
+
+<!-- Gift Box -->
+<div id="giftBox" onclick="openGift()"></div>
+
+<!-- Birthday Message Section -->
+<div id="messageSection" class="section">
+  <div id="message">🎉💖💕 Happy Birthday Titli!! 💖💕🎉</div>
+  <button id="letterButton" class="nextButton" style="display:inline-block;" onclick="showLetter()">Wanna see what your smile made me write? 😏💌</button>
+</div>
+
+<!-- Letter Section -->
+<div id="letterSection" class="section">
+  <div id="letterBox">
+  Pyaari Titli 🌸,  
+
+Tu meri vo khushi hai, jisko main kabhi apne se dur kar hi nahi sakta. Pata nahi kaise tu hamesha mujhe hasa deti hai. Ek ladki jo khubsurat ✨, smart, caring, shaandaar, mastikhor, helping, cute 🦋, gusse waali ho, vo aaj kal kahan aasaani se milegi. Agar mil bhi jaaaye, to bhi meri Titli jitni anokhi to nahi hogi.  
+
+Tujhe chidhaane mein hi to sabse jyada maja aata hai 😉. Jab tu chidhti hai ya gussa ho jaati hai, tab tujhe manana hi mujhe sabse jyada pasand hai. Teri taareef to main din bhar baithke karu, to bhi kam pade. Aur jab tere muh se vo ‘aww’ 🥰 sunne ko mile to lagta hai ki duniya mein sabse successful hu main. Aisa lagta hai ki iss universe ki sabse costliest aur bestest cheez mil gyi hai mujhe.  
+
+Aaj aapko janamdin pe hum mil to nhi paayenge, isliye ye chhoti si birthday gift humaari taraf se aapko. 🥳💖✨Sabse pehle to Very Happy Birthday aapko 💞🎉💫. Bas ab ye gift enjoy kijiye aap 😏💫💖 — aur yaad rakhiye, duniya ka sabse annoying aur cutest dost hamesha aapke saath hai 😉💞
+  </div>
+  <button id="photoButton" class="nextButton" style="display:inline-block; margin-top: 40px;" onclick="showPhotos()">Next surprise for the beauty 💕✨</button>
+</div>
+
+<!-- Photos Section -->
+<div id="photoSection" class="section">
+  <div id="photoContainer">
+    <img id="photo" src="" alt="photo" />
+    <div id="caption"></div>
+  </div>
+  <button id="finalButton" class="nextButton" style="margin-top: 40px;">One last thing from your paglu 😎❤️</button>
+</div>
+
+<!-- Final Message Section -->
+<div id="finalSection" class="section">
+  <div id="finalMessage" style="white-space: pre-line; max-width: 600px; line-height: 1.7em; font-size: 1.1em; color:#333;">
+You know Titli... agar smiles stars hoti na, to tu poori galaxy hoti 💫  
+Pata nahi kaise, par jabse tu meri life mein aayi hai, sab kuch thoda aur bright lagta hai — jaise duniya ne filter laga liya ho sirf tere liye 😌  
+Tera har ek andaaz, har ek muskurahat, ek alag vibe deti hai — aur main bas sochta rehta hoon, “arre ye itni perfect kaise ho sakti hai yaar?” 💕  
+
+Kabhi kabhi lagta hai universe ne thoda extra pyaar bana ke tujhme daal diya ho.  
+Tu wo insan hai jo normal moments ko bhi special memory bana deti hai.  
+Aur sach bolu to, agar main tujhe kabhi chupchaap dekh raha hoon na... to bas thank kar raha hota hoon universe ko — for giving me my favorite kind of beautiful distraction 😏💖
+  </div>
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("giftBox").style.display = "none";
+  const msgSec = document.getElementById("messageSection");
+  msgSec.classList.add("show");
+
+  const icons = ["💗","🦋","✨","💞","🦋","💖"];
+  for (let i = 0; i < 20; i++) {
+    const el = document.createElement("div");
+    el.className = "heart";
+    el.textContent = icons[i % icons.length];
+    el.style.left = Math.random() * window.innerWidth + "px";
+    el.style.top = window.innerHeight + "px";
+    el.style.animationDelay = (Math.random() * 5) + "s";
+    el.style.fontSize = 20 + Math.random() * 20 + "px";
+    document.body.appendChild(el);
+  }
+}
+
+function fadeSection(hideId, showId){
+  const hideSec = document.getElementById(hideId);
+  const showSec = document.getElementById(showId);
+  hideSec.classList.remove("show");
+  hideSec.classList.add("fadeOut");
+  setTimeout(()=>{ showSec.classList.add("show");
+    if(showId === "letterSection") document.getElementById("letterBox").classList.add("show");
+  }, 1000);
+}
+
+function showLetter(){ fadeSection("messageSection","letterSection"); }
+
+const photos = [
+  "photo1.jpg",
+  "photo2.jpg",
+  "photo3.jpg",
+  "photo4.jpg",
+  "photo5.jpg",
+  "photo6.jpg"
+];
+
+const captions = [
+  "You’re the reason I smile at my phone like a fool 😅💕",
+  "Tu hasi to lagta hai duniya thoda zyada pretty ho gayi 🌸✨",
+  "Tere messages aate hi phone bhi blush karta hoga 😉💌",
+  "Tu gussa kare ya hass de, dono mein pighalne wala effect same hai 😅💖",
+  "Haan haan, tujhe meri flirting ‘lame’ lagti hai 😏… par fir bhi tu hass deti hai — bas wahi meri jeet hoti hai 😉🔥",
+  "Dil chahta hai, tu ek baar kahe ‘paglu’ aur main pura din khush 😄💫"
+];
+
+let index = 0;
+
+function showPhotos(){
+  fadeSection("letterSection","photoSection");
+  index = 0;
+  document.getElementById("finalButton").style.display = "none";
+  cyclePhotos();
+}
+
+function cyclePhotos(){
+  const photo = document.getElementById("photo");
+  const caption = document.getElementById("caption");
+  const finalBtn = document.getElementById("finalButton");
+
+  if(index >= photos.length){
+    setTimeout(()=>{ 
+      finalBtn.style.display = "inline-block"; 
+      finalBtn.onclick = () => showFinal();
+    }, 800);
+    return;
+  }
+
+  photo.style.opacity = 0;
+  caption.style.opacity = 0;
+
+  setTimeout(()=>{
+    photo.src = photos[index];
+    caption.textContent = captions[index];
+    photo.style.opacity = 1;
+    caption.style.opacity = 1;
+
+    setTimeout(()=>{
+      photo.style.opacity = 0;
+      caption.style.opacity = 0;
+      index++;
+      setTimeout(cyclePhotos, 1000);
+    }, 3000);
+  }, 800);
+}
+
+function showFinal(){ fadeSection("photoSection","finalSection"); }
+</script>
+</body>
+</html>
